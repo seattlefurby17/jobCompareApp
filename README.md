@@ -8,7 +8,7 @@ A lightweight tool for comparing job offers using customizable scoring weights. 
 - Add, edit, view, and delete job offers with detailed compensation fields  
 - Store and update comparison weight settings  
 - Auto‑creates database tables and default settings  
-- Job comparision is auto compares from the job list and manual in compare page
+- Job comparison is auto compares from the job list and manual in compare page
 - Side-by-side comparison with category breakdown table 
 
 ---
@@ -18,7 +18,7 @@ A lightweight tool for comparing job offers using customizable scoring weights. 
 ```
 backend/
   controllers/
-    compareControler.js
+    compareController.js
     jobsController.js
     settingController.js
   db/
@@ -40,9 +40,9 @@ backend/
 frontend/
   src/
     component/
-      Navbar.jxs...
+      Navbar.jsx...
     pages/
-      Homepage.jxs...
+      Homepage.jsx...
     styles/
       Homepage.css...
 
@@ -58,7 +58,7 @@ README.md
 ## 🧰 Tech Stack
 - Frontend: React, Reactrouter, Vite  
 - Backend: Node.js + Express 
-- Databse: SQLite 
+- Database: SQLite 
 - Testing: Jest, Supertest 
 - Dev Tools: Thunder Client, Git + GitHub  
 
@@ -101,11 +101,11 @@ GET /jobs/:id - retrieve a single job by ID
 
 GET /settings — get weight settings 
 
-PUT	PUT /jobs/:id	- update a job offer
+PUT	/jobs/:id	- update a job offer
 
 PUT /settings — update settings 
 
-DELETE	DELETE /jobs/:id	- delete a job offer
+DELETE /jobs/:id	- delete a job offer
 
 POST	POST /compare	- compare two jobs and return weighted scores
 
@@ -141,12 +141,13 @@ feature/settings
 feature/compare-logic
 
 ## 📌 Roadmap
-Finish CRUD routes
 
-Add scoring logic
+Finished CRUD routes
 
-Build frontend
+Added scoring logic
 
-Implement tests to verify backend logic
+Built frontend
+
+Implemented tests to verify backend logic
 
 Optional: auth + deployment + CI/CD
